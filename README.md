@@ -24,9 +24,27 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 To learn more about Next.js, take a look at the following resources:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
 
+## Environment Variables
+
+Add your secrets in the project root `.env.local` file. Copy the keys from `.env.example` and fill them in with your own values.
+
+For Auth.js and Google OAuth, use these variables:
+
+- `AUTH_SECRET`
+- `AUTH_GOOGLE_ID`
+- `AUTH_GOOGLE_SECRET`
+
+For extraction and storage, use these variables:
+
+- `GEMINI_API_KEY`
+- `GEMINI_MODEL`
+- `SUPABASE_URL`
+- `SUPABASE_SERVICE_ROLE_KEY`
+- `SUPABASE_APPLICATIONS_TABLE`
+- `GMAIL_QUERY`
+
+Supabase also needs the `next_auth` schema exposed in the API settings so Auth.js can read and write the auth tables.
 You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
 
 ## Deploy on Vercel
